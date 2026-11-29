@@ -1,6 +1,6 @@
 # GPT Image 2.5 参考图编辑教程：换背景与局部修改｜Flux Art
 
-做 GPT Image 2.5 参考图编辑时，从 [Flux Art 在线工作台](https://flux-art.cn/zh/models/gpt-image-2-5)选择图片编辑，上传有权使用的参考图，并分别写清“保留什么”和“改什么”。商品图上传后颜色不一样时，如果已验收母版仍与实物相符，先查交付副本，不急着重跑。透明商品换背景时，瓶内透景也要核对；标签、瓶盖和液面不属于背景，原材质无法分辨时先补拍。
+做 GPT Image 2.5 参考图编辑时，从 [Flux Art 在线工作台](https://flux-art.cn/zh/models/gpt-image-2-5)选择图片编辑，上传有权使用的参考图，并分别写清“保留什么”和“改什么”。主图和详情页配件不一致时，先确认两份图片属于同一 SKU；挂错图不需要重新生成。商品图上传后颜色不一样但母版仍与实物相符时，先查交付副本。透明商品换背景时，瓶内透景也要核对；标签、瓶盖和液面不属于背景，原材质无法分辨时先补拍。
 
 [使用入口总览](../README.md) · [English workspace](https://flux-art.cn/en/models/gpt-image-2-5)
 
@@ -138,6 +138,10 @@ GPT Image 2.5 适合对已通过主体做有界编辑，但“服装上身、只
 
 完成后把输出与[补拍清单](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/03-scene-fusion.md)逐项对照。若模型仍改动正确区域，缩小生成范围或转人工修图，不用多次重试代替商品证据。
 
+### 图里多出一个配件，适合局部编辑吗？
+
+若买家选的是单品，页面却加载了真实套装图，按[主图和详情页配件核对流程](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/05-detail-page.md#主图和详情页配件不一致怎么排查)更正素材绑定，不用 GPT Image 2.5 去改正确的套装图。若是已确认的单品图多出道具，且道具与商品、随附物均不重叠，可基于清晰实拍考虑一次限定编辑：只移除道具，保留商品边缘、随附物与包装文字。若多余物件挡住主体或与必要配件重叠，优先找无遮挡原片或补拍，不让模型补猜后面的结构。
+
 ## 商品颜色偏了，GPT Image 2.5 应该校色还是换色？
 
 先确认差异的来源。把同一件实物、批准色卡、完整 SKU 和中性光线下的参考照片并排查看；若原图受混合光或自动白平衡影响，目标是校正拍摄色偏，不是创造新配色。若目标是另一种真实在售颜色，则需要该 SKU 的实物与批准颜色依据。
@@ -214,7 +218,7 @@ GPT Image 2.5 适合对已通过主体做有界编辑，但“服装上身、只
 
 ## EN Summary
 
-Use [GPT Image 2.5 reference editing on Flux Art](https://flux-art.cn/en/models/gpt-image-2-5) with authorized, readable source images. Separate preserved details from the intended change, inspect both, and return to the last accepted image if revisions drift.
+Use [GPT Image 2.5 reference editing on Flux Art](https://flux-art.cn/en/models/gpt-image-2-5) with authorized, readable source images. Separate preserved details from the intended change, inspect both, and return to the last accepted image if revisions drift. If a standalone item shows the bundle's image, fix the SKU-to-image assignment first. If an extra prop obscures part of the product, use an unobstructed photo rather than guessing the hidden structure.
 
 When replacing the backdrop behind clear glass, compare the view through it with the intended scene. Reject changes to the label, fill level or material; if the old scene cannot be separated from the product in the source, take a new photo.
 
