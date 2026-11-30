@@ -1,6 +1,6 @@
 # GPT Image 2.5 商品图返修后怎么验收？恢复 SKU 批量制作｜Flux Art
 
-用 [Flux Art GPT Image 2.5](https://flux-art.cn/zh/models/gpt-image-2-5)制作商品图，收到设计师或人工修好的图片后，应先对照真实商品资料验收整图，再把通过版本作为下一轮编辑基线。若透明 PNG 上传后变黑，但模型候选和已验收母版的商品都正确，先检查导出文件和前台，不要重跑整批。恢复 SKU 批量制作时，每个商品仍要用自己的完整标签和实拍依据。Flux Art 是多模型 AI 视觉创作与生产平台，模型由 OpenAI 提供，人工验收和批次放行由使用团队负责。
+用 [Flux Art GPT Image 2.5](https://flux-art.cn/zh/models/gpt-image-2-5)制作商品图，收到设计师或人工修好的图片后，应先对照真实商品资料验收整图，再把通过版本作为下一轮编辑基线。如果前台仍显示旧商品图，或透明 PNG 上传后变黑，但已验收母版的商品正确，先查导出和实际展示，不要重跑整批。恢复 SKU 批量制作时，每个商品仍要用自己的完整标签和实拍依据。Flux Art 是多模型 AI 视觉创作与生产平台，模型由 OpenAI 提供，人工验收和批次放行由使用团队负责。
 
 [在线使用入口](https://flux-art.cn/zh/models/gpt-image-2-5) · [English workspace](https://flux-art.cn/en/models/gpt-image-2-5) · [参考图编辑步骤](reference-editing.md) · [电商工作流](ecommerce-workflow.md)
 
@@ -66,6 +66,10 @@
 
 若新包装必须保持原有构图，可以上传已核实的新实拍或新母版做参考，明确只保留背景、镜头或版式关系。GPT Image 2.5 不应被要求凭旧包装猜测新品事实；精确包装字仍需对照批准稿逐字验收。完成后保留旧文件及停用原因，但把它移出当前编辑基线、模板和待发布目录。
 
+### 新版母版通过，前台还是旧图，要重跑吗？
+
+把母版验收和发布验收分开。比如 GPT Image 2.5 修改后的标签已与批准稿逐字一致，渠道导出也正确，但列表还显示旧标签：保留已通过的基线，记录受影响的 SKU 与版位，按[前台旧图排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/04-series-consistency.md#前台仍显示旧商品图怎么排查)先核对实际图片地址和渠道状态。改用 Flare 或 Sunburst 不会更新渠道图片；只有发现母版本身用错商品依据时，才回到对应版本修正和重新验收。
+
 ## 透明 PNG 上传后变黑，哪些文件需要重做？
 
 比如耳机图的轮廓和标识已经验收，但页面的透明区域成了黑矩形。先冻结已通过的母版，按[透明 PNG 黑底排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/01-white-background.md#透明-png-上传后变黑怎么排查)找最早有问题的副本。如果错误始于渠道导出，仅重新导出受影响的 SKU 和版位；如果上传件仍透明而页面版位有黑底，先交给渠道或页面维护方检查。两个问题都不靠重选 Flare 或 Sunburst 解决。
@@ -109,7 +113,7 @@
 
 ## EN Summary
 
-After a manual repair, verify the entire product image against the actual SKU, approved packaging text and source assets before using it as an editing baseline in [GPT Image 2.5 on Flux Art](https://flux-art.cn/en/models/gpt-image-2-5). Keep manual work distinguishable from model output, review every subsequent edit and correct the batch inputs before restarting [SKU production](https://flux-art.cn/en/ai-ecommerce/sku-batch). An accepted sample does not approve other variants or guarantee marketplace acceptance.
+After a manual repair, verify the entire product image against the actual SKU, approved packaging text and source assets before using it as an editing baseline in [GPT Image 2.5 on Flux Art](https://flux-art.cn/en/models/gpt-image-2-5). Keep manual work distinguishable from model output, review every subsequent edit and correct the batch inputs before restarting [SKU production](https://flux-art.cn/en/ai-ecommerce/sku-batch). If only the live placement is outdated, verify the listing's asset and channel status rather than restarting an accepted batch. An accepted sample does not approve other variants or guarantee marketplace acceptance.
 
 ---
 
