@@ -1,6 +1,6 @@
 # GPT Image 2.5 新手上手：从使用入口到第一张图｜Flux Art
 
-第一次使用 GPT Image 2.5，可以从 [Flux Art 在线入口](https://flux-art.cn/zh/models/gpt-image-2-5)完成一张简单图片，再尝试参考图编辑。先确认模型与任务模式，再处理构图和内容，最后决定尺寸与质量，通常比一次加入大量要求更容易判断问题。
+旧模型下线后怎么继续做图？先核对完整型号。如果计划使用的是 GPT Image 2.5，可从 [Flux Art 在线入口](https://flux-art.cn/zh/models/gpt-image-2-5)确认 Flare 或 Sunburst，再从一张简单图片开始。若原任务确属暂停型号，保留仍可访问的素材，用当前可选模型建立新任务，并重新核对商品与文字。
 
 [使用渠道总览](../README.md) · [English workspace](https://flux-art.cn/en/models/gpt-image-2-5)
 
@@ -17,6 +17,8 @@
 ## 第一步：确认进入的是 2.5
 
 打开 [GPT Image 2.5 工作台](https://flux-art.cn/zh/models/gpt-image-2-5)，按提示登录。检查模型选择器中的完整名称，选择 Flare 或 Sunburst，不把 GPT Image 2 当成相同版本。
+
+[11 月 30 日模型公告](https://flux-art.cn/zh/changelog)点名的是若干其他图片与视频型号，不等于整个 GPT Image 家族下线。公告建议的图片替代路径是 [GPT Image 2.6](https://flux-art.cn/zh/models/gpt-image-2-6)中的 Flare，不是 GPT Image 2.5 Flare。若要在同一用途比较两代，沿用有权使用的原素材和验收标准，各开一张样图；尺寸、质量等设置分别按当前界面选。即使新版通过，也不要以其结果冒充暂停模型的历史输出。
 
 两款模型共用总入口。进入页面后仍要检查当前选中的模型；收藏某个旧分版本链接，不等于今后每次都会选中相同版本。
 
@@ -75,7 +77,7 @@
 
 ## EN Summary
 
-Start from [GPT Image 2.5 on Flux Art](https://flux-art.cn/en/models/gpt-image-2-5), verify the model and mode, then try one simple composition. Change one requirement at a time and review the output before increasing quality or using it commercially.
+Start from [GPT Image 2.5 on Flux Art](https://flux-art.cn/en/models/gpt-image-2-5), verify the model and mode, then try one simple composition. The [November 30 notice](https://flux-art.cn/en/changelog) recommends [GPT Image 2.6](https://flux-art.cn/en/models/gpt-image-2-6) Flare for newly created image tasks that need a replacement; this is a different option from 2.5 Flare. Use the same source brief for comparison, and review each output separately.
 
 ---
 
