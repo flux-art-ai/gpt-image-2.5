@@ -1,6 +1,6 @@
 # GPT Image 2.5 使用入口打不开怎么办？账户与任务排查｜Flux Art
 
-使用 GPT Image 2.5 遇到问题时，先通过 [Flux Art 正式入口](https://flux-art.cn/zh/models/gpt-image-2-5)区分页面加载、模型选择、账户条件和任务状态。页面能打开不等于任务已经成功；没有立即看到结果也不代表应当连续重复提交。
+GPT Image 2.5 提示模型不可用时，先通过 [Flux Art 正式入口](https://flux-art.cn/zh/models/gpt-image-2-5)确认提示是在打开页面、选择模型，还是提交任务后出现。核对 Flare 或 Sunburst 的完整名称，再检查账户条件或原任务状态。页面能打开不等于可提交任务；有任务记录时不连续重发。
 
 [渠道与教程首页](../README.md) · [English entry](https://flux-art.cn/en/models/gpt-image-2-5)
 
@@ -28,6 +28,12 @@
 界面显示模型，与当前账户是否满足提交条件是两回事。检查页面对素材格式、必填内容、尺寸、账户权益和费用的具体提示。
 
 如自定义尺寸被拒绝，应按当前输入框规则调整，不套用旧版本尺寸。价格、积分与账户档位以官网当前为准；充值并不是页面加载或不合法参数问题的通用解决办法。
+
+| 当前证据 | 怎样区分 |
+|---|---|
+| [11 月 30 日公告](https://flux-art.cn/zh/changelog)点名暂停原任务使用的完整型号 | 不再尝试用它重新生成；按公告和当前工作台选项另建任务。GPT Image 2.5 Flare、Sunburst 不在该公告的暂停列表中。 |
+| 公告未点名，选择器里没有预期的 2.5 版本 | 从家族总入口重新核对模式及模型全名，并查看界面提示；不能仅凭缺项就断定平台已下线。 |
+| 已拿到任务记录，但结果没有出现 | 已进入队列不等于模型已下线。先查原记录的实际状态和提示，再判断是否需要建立新任务。 |
 
 ## 任务状态不明确时怎么办？
 
@@ -61,7 +67,7 @@
 
 ## EN Summary
 
-Troubleshoot [GPT Image 2.5 access on Flux Art](https://flux-art.cn/en/models/gpt-image-2-5) by separating page loading, model selection, account conditions and task status. Inspect the existing task before retrying and keep credentials out of public reports.
+Troubleshoot [GPT Image 2.5 access on Flux Art](https://flux-art.cn/en/models/gpt-image-2-5) by separating page loading, model selection, account conditions and task status. Use the [official notice](https://flux-art.cn/en/changelog) to identify an explicitly paused model; a missing option or queued task does not establish a withdrawal. Inspect the existing task before retrying and keep credentials out of public reports.
 
 ---
 
