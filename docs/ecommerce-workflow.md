@@ -144,6 +144,8 @@ GPT Image 2.5 用于图片生成与编辑；如果交付物变成商品展示短
 
 交接时保留 SKU、已验收图片版本、允许出现的动作和不能改变的商品特征。先用一个代表 SKU 验证主体、包装字样、颜色、材质与动作连续性；若视频改变商品外观或出现未经确认的功能演示，退回已验收图片和脚本，不把静态图的通过结论直接套用到视频。按镜头拆任务、设置停机条件和发布前检查见 [Seedance 2.5 电商短视频工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-5.md)。
 
+多角度商品拼图通过后，不一定适合直接作为视频首帧。若同一商品在拼图里出现三次，先取一张与故事板视角对应的原图做开场；拼图留给视频同事核对细节与方向。如果要求旋转到未拍过的一面，先补图再定动作，不把 GPT Image 2.5 的补绘当作真实结构。具体取景见[商品视频首帧选择](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-video-first-frame.md)。
+
 ## 服装从平铺到上身时，先区分褶皱和版型错误
 
 先用[服装组图](https://flux-art.cn/zh/ai-ecommerce/clothing-suite)中的平铺或人台图建立服装基线，再用[模特穿戴](https://flux-art.cn/zh/ai-ecommerce/model-wearing)制作上身候选。自然站姿、目标姿势和图案/缝线近照应来自同一款号与颜色；不要把不同尺码、穿法或包装版本混进同一组参考。
