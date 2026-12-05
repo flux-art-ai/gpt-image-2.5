@@ -146,6 +146,8 @@ GPT Image 2.5 用于图片生成与编辑；如果交付物变成商品展示短
 
 多角度商品拼图通过后，不一定适合直接作为视频首帧。若同一商品在拼图里出现三次，先取一张与故事板视角对应的原图做开场；拼图留给视频同事核对细节与方向。如果要求旋转到未拍过的一面，先补图再定动作，不把 GPT Image 2.5 的补绘当作真实结构。具体取景见[商品视频首帧选择](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-video-first-frame.md)。
 
+2.5 的已验收静态图可作为 [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3)的图片参考候选。如果手头还有一段需要沿用运镜的获准视频，可单独评估 [Magi-2](https://flux-art.cn/zh/models/magi-2)；不要把静态图改成视频文件就当作运镜参考。交接时分别标明「商品事实来自哪张图」和「镜头动作来自哪里」，保留原静态图供逐帧复核。
+
 ## 服装从平铺到上身时，先区分褶皱和版型错误
 
 先用[服装组图](https://flux-art.cn/zh/ai-ecommerce/clothing-suite)中的平铺或人台图建立服装基线，再用[模特穿戴](https://flux-art.cn/zh/ai-ecommerce/model-wearing)制作上身候选。自然站姿、目标姿势和图案/缝线近照应来自同一款号与颜色；不要把不同尺码、穿法或包装版本混进同一组参考。
