@@ -156,6 +156,10 @@ GPT Image 2.5 适合对已通过主体做有界编辑，但“服装上身、只
 
 真实 SKU 换色可进入[产品换色](https://flux-art.cn/zh/ai-ecommerce/product-recolor)，但应为目标 SKU 准备实物图、批准色卡与明确映射；该工具按任务组织，不代表它使用 GPT Image 2.5。无论走哪条路径，输出后都要重新检查材质高光、包装文字、Logo、阴影和未要求变化的区域。完整判断表见[商品颜色排错流程](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/07-troubleshooting.md)。
 
+### 加了场景参考才偏色，先改哪个变量？
+
+留在同一个 GPT Image 2.5 版本，用同一张基准商品照和同一条换背景提示词。把疑似引入色偏的场景参考拿掉，保留其他设置，做一张对照。若去掉场景图后商品恢复正常，只用文字交代光照，或改用无同类商品的空场景图；若两张仍偏色，检查基准图与光线要求，不急着切换 Flare / Sunburst。反光材质上确实存在的环境色，应结合实物资料判断，不要把所有高光视为错误。
+
 ### 上传后才变色，还要换 Flare 或 Sunburst 吗？
 
 母版在色彩管理查看环境中仍与批准色卡一致，就不必切换 Flare / Sunburst，也不用写补偿色偏的提示词。先按[上传色差排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/07-troubleshooting.md#商品图上传后颜色不一样怎么排查)检查上传副本与页面图片。如果母版已经偏离源参考，才回到编辑前的正确版本；先核对同一光线下的实物和参考图，再限定一个修改目标。只在页面上看见偏差，不能证明模型改错了商品颜色。
