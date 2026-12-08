@@ -128,6 +128,10 @@ For an unwanted person or prop, use the separate [Object Remover tool](https://f
 
 对照实物检查表冠、表带和轮廓；未拍到表背时，先补拍或删掉该视角。文字在最后排版，标明正面和侧面，并用[缩略图件数检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/05-detail-page.md#商品多角度拼图怎样避免看成多件套)确认两格没有被理解成两件。无论使用 Flare 或 Sunburst，都执行同一验收。
 
+### 两款并排的对比图，怎么只修其中一款？
+
+不要把整张双栏图交给 GPT Image 2.5 重画。保留原排版文件，导出需要修改的一款单独编辑；例如只换右栏露营杯的底色，保留杯口、把手及原标签。编辑通过后替换该栏图片层，再核对型号文字、图片链接和原左栏。若替换的是商品型号，先换成新型号实拍，不能用旧图改名代替。[A+ 同系列对比图流程](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/a-plus-product-comparison.md)。
+
 ## 一组图片的交付检查
 
 - 每张图片是否属于正确商品与 SKU。
