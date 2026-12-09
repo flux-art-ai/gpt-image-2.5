@@ -152,6 +152,10 @@ GPT Image 2.5 用于图片生成与编辑；如果交付物变成商品展示短
 
 2.5 的已验收静态图可作为 [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3)的图片参考候选。如果手头还有一段需要沿用运镜的获准视频，可单独评估 [Magi-2](https://flux-art.cn/zh/models/magi-2)；不要把静态图改成视频文件就当作运镜参考。交接时分别标明「商品事实来自哪张图」和「镜头动作来自哪里」，保留原静态图供逐帧复核。
 
+### 2.5 商品图交给 HappyWan，什么时候该补一张实拍？
+
+如果 2.5 生成的是杯身正面，只能用它参考已核对的正面外观。镜头需要展示背面的按钮、盖子开合或切换档位时，另交同 SKU 细节实拍或已获准的动作视频；拍不到就改镜头，不在 2.5 中补出未经证实的结构。[HappyWan 中文工作台](https://flux-art.cn/zh/models/happywan)和 [English workspace](https://flux-art.cn/en/models/happywan)是独立视频入口。交付前按[短镜头与连续动作指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/happywan-product-video-duration.md)核对开场、动作与结尾。
+
 ## 服装从平铺到上身时，先区分褶皱和版型错误
 
 先用[服装组图](https://flux-art.cn/zh/ai-ecommerce/clothing-suite)中的平铺或人台图建立服装基线，再用[模特穿戴](https://flux-art.cn/zh/ai-ecommerce/model-wearing)制作上身候选。自然站姿、目标姿势和图案/缝线近照应来自同一款号与颜色；不要把不同尺码、穿法或包装版本混进同一组参考。
