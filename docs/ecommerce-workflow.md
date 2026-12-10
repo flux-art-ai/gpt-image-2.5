@@ -58,6 +58,10 @@ GPT Image 2.5 适用于另一个明确任务：从已经验收的单张视觉出
 
 For a transparent product cutout, use Flux Art’s separate [Background Remover workspace](https://flux-art.cn/en/ai-tools/remove-background), not a GPT Image 2.5 setting. The tool page lets you describe the subject to keep and warns that details or composition may change. Review the outline against the source and intended background, then verify product labels, color, accessories and transparent parts. Use [Background Replace](https://flux-art.cn/en/ai-ecommerce/product-background) when the goal is to place the complete product in a new scene.
 
+### GPT Image 2.5 修完单张商品图，怎样交给下个编辑者？
+
+只需要替换海报里的一款商品时，先记录所修图片的 SKU 和版本，在原排版文件里只换商品图片层。保留背景、文字和样式层，由接手者打开源文件试着关闭商品层、改一行标签。下载的单张成品不是原排版源稿；失去源稿时，用批准文字和原素材重建版式，不把其他模型的拆层选项套给 Flare / Sunburst。[透明素材与可编辑源稿的交付区别](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-product-layers.md)。
+
 ## 移除照片中的干扰物时，不要把它当成 GPT Image 2.5 参数
 
 若现有商品照片中有需要清除的路人或杂物，Flux Art 提供独立的[智能消除工具](https://flux-art.cn/zh/ai-tools/object-remover)（[Object Remover English tool](https://flux-art.cn/en/ai-tools/object-remover)）。工具页说明需要上传一张静态图片、涂抹待移除对象；附加要求可选填，处理会尝试补全周围背景。它属于单独的后处理入口，并非 GPT Image 2.5 Flare/Sunburst 的模型开关或固定底层能力。
