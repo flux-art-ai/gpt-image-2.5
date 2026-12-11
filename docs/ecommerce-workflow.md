@@ -138,6 +138,8 @@ For an unwanted person or prop, use the separate [Object Remover tool](https://f
 
 ## 一组图片的交付检查
 
+**如果是同一件商品的前后状态，先核对共同参照。** 用 GPT Image 2.5 Flare 或 Sunburst 修改其中一张的背景后，把两张并排与实拍比较。商品脚下的接触线、台面边缘、参照物和拍摄角度不能因单侧编辑变成另一套尺度。若覆盖共同参照或让两侧看起来像不同大小的两件商品，保留原片，只在排版文件中改留白与标签。参见[同一商品前后状态的实拍与版式检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-before-after.md)。
+
 - 每张图片是否属于正确商品与 SKU。
 - 标识、包装文字、配件数量是否与实物一致。
 - 主图与详情页的颜色、结构和卖点是否互相矛盾。
