@@ -20,6 +20,8 @@ Flux Art 的参考图精细编辑公告介绍了生成前在图片上自由绘�
 
 检查开合结构、把手、边角与颜色。如果图片出现原商品没有的配件，不能作为该商品的展示图。
 
+**版位指定像素，和只想保留更多裁切余量，是两个需求。** GPT Image 2.5 家族页提供自定义尺寸，需符合该页列出的像素与比例范围；不满足时按版位另行裁切或导出。相比之下，[Nano Banana 3 专题](https://flux-art.cn/zh/models/nano-banana-3)（[English](https://flux-art.cn/en/models/nano-banana-3)）提供最高 8K 的分辨率预设，不是任意宽高输入。先用目标裁切核对有效像素，别只按工具上的档名交付；[商品图分辨率选用指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-8k-product-images.md)有换算示例。
+
 ## 已验收的 GPT Image 2.5 图片怎样复用？
 
 需要继续制作套图、SKU 变体或详情页模块时，可在 [Flux Art 资产库](https://flux-art.cn/zh/assets)集中查看和复用上传素材与生成结果。先保留原始商品图，再从已经逐项验收的候选开始；交接记录中自行注明完整 SKU、图片用途、Flare 或 Sunburst、修订号和验收状态。
