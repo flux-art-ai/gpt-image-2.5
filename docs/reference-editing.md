@@ -49,6 +49,8 @@ GPT Image 2.5 适合对已通过主体做有界编辑，但“服装上身、只
 
 瓶外换好而瓶内仍透出木纹，先用[透景、瓶边和标签的验收表](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/03-scene-fusion.md#透明商品换背景后瓶身还看得到旧背景怎么办)找出原片可保留的信息。若标签变形、液面移动或透明变成磨砂，退回原图或补拍；不要用后续编辑遮住错误。最终按实际投放背景验收，不能用浅底的通过结论替代深底验收。
 
+深底候选新增一条横向高光时，不要立刻圈选抹掉：先以原片的瓶肩和标签为固定参照，看液体边界是否移动。比较 Flare 和 Sunburst 时，两张候选都用同一张直立、同机位的实拍做基线。若只有反光改变而实物仍清楚，无需返修液面；不能分辨时先补拍。[液面与反光的对照检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-fill-level.md)
+
 ## 场景二：只改一种材质
 
 概念设计可以尝试材质变化；真实在售商品图必须以实际材质为准，不把概念效果当作商品实拍。
