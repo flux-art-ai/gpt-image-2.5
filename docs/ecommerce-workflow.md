@@ -98,6 +98,8 @@ For an unwanted person or prop, use the separate [Object Remover tool](https://f
 
 把代表图交给 [SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch)前，可先整理为“一行一个完整 SKU”，再按 Enter 逐条添加，或用逗号、分号、换行分隔后粘贴。提交前核对标签数量与所需输出；当前生成数量受可用并发影响。页面的“AI 自由设计 / 参考模板”是工作模式，不表示它固定调用 GPT Image 2.5；模板也不能替代真实 SKU 资料。
 
+**只能复用版式，不能拿小杯修成大杯。** 在 GPT Image 2.5 试好干净背景后，把它作为构图参考；换到另一容量时先换入该款真实商品原片，容量数字放在可核对的文字层。如果两款原片缺少共同尺度，别把分别放大的画面用作尺寸对比。验收时逐款回到[实物、成品与选款页面的对应关系](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/sku-batch-same-color-capacity.md)。
+
 ## GPT Image 2.5 商品尺寸图可以从照片估尺寸吗？
 
 不要从生成图反推尺寸。以带把手的收纳箱为例：如果只需为规格卡准备一张无字背景，可用 Flare 或 Sunburst 编辑背景，并检查把手、卡扣和箱体开合状态是否仍与参考图一致。要标最大外宽时，优先采用能看见两个测量端点的实拍，将批准数值和尺寸线放在独立排版层。输出把手位置变了，或一侧被遮住时，不沿着新轮廓挪动测量线，应换回可靠实拍。
