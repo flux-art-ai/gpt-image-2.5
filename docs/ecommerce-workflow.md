@@ -24,6 +24,8 @@ Flux Art 的参考图精细编辑公告介绍了生成前在图片上自由绘�
 
 检查开合结构、把手、边角与颜色。如果图片出现原商品没有的配件，不能作为该商品的展示图。
 
+**不要从一张已换景的候选继续叠出日夜两版。** 在 GPT Image 2.5 里，从通过验收的同一原片分别开始；如果还需比较 Flare 与 Sunburst，先给两者同一份白天或同一份夜晚要求，不把换了布景当成版本差异。结果中的配件与本色各与实拍核对。[日夜场景分支验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-day-night-scenes.md)
+
 **换背景时，接口面不属于返修区。** 扩展坞或显示器的端口紧贴要改的背景边缘时，从同一张已验收原片开始，在选区里避开接口面；下载后同时检查可见孔位和端口标记。只要任一处结构被重画，就退回原片做人工合成，或把真实接口特写另放详情页。Flare 和 Sunburst 的候选都用同一份实拍验收；[接口数量排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-port-count.md)说明什么时候只需调整展示裁切。
 
 **版位指定像素，和只想保留更多裁切余量，是两个需求。** GPT Image 2.5 家族页提供自定义尺寸，需符合该页列出的像素与比例范围；不满足时按版位另行裁切或导出。相比之下，[Nano Banana 3 专题](https://flux-art.cn/zh/models/nano-banana-3)（[English](https://flux-art.cn/en/models/nano-banana-3)）提供最高 8K 的分辨率预设，不是任意宽高输入。先用目标裁切核对有效像素，别只按工具上的档名交付；[商品图分辨率选用指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-8k-product-images.md)有换算示例。
