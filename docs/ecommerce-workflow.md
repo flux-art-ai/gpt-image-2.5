@@ -170,6 +170,8 @@ GPT Image 2.5 用于图片生成与编辑；如果交付物变成商品展示短
 
 多角度商品拼图通过后，不一定适合直接作为视频首帧。若同一商品在拼图里出现三次，先取一张与故事板视角对应的原图做开场；拼图留给视频同事核对细节与方向。如果要求旋转到未拍过的一面，先补图再定动作，不把 GPT Image 2.5 的补绘当作真实结构。具体取景见[商品视频首帧选择](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-video-first-frame.md)。
 
+**GPT Image 2.5 静态稿交给 Seedance 2.6 做首尾帧时，分开验收两端。** 只改背景的核准图片可以交作开场候选；尾帧若要显示同一支架折叠到位，另附该状态实拍，不用生成的姿态替实物确认。图片工作台不负责生成中间动作；在 [Seedance 2.6](https://flux-art.cn/zh/models/seedance-2-6)或 [2.6 Flash](https://flux-art.cn/zh/models/seedance-2-6-flash)按[首尾帧交付清单](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-6-vs-flash-product-video.md)对照首帧、动作中段和尾帧。
+
 **交给 Seedance 2.5 Flash 时，把图片和运镜参考分开交。** 让核准的商品图说明外形，并注明文件对应的 SKU；若另有获准视频，写明只借哪一段的移动方向和停顿，不沿用其中的物件、字幕或产品动作。去 [Flash 中文专题](https://flux-art.cn/zh/models/seedance-2-5-flash)或 [English model page](https://flux-art.cn/en/models/seedance-2-5-flash)时，保留 GPT Image 2.5 静态稿作对照，而不是把它导成假参考视频。两条交付路径见[商品运镜与参考片指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-5-flash-product-camera.md)。
 
 2.5 的已验收静态图可作为 [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3)的图片参考候选。如果手头还有一段需要沿用运镜的获准视频，可单独评估 [Magi-2](https://flux-art.cn/zh/models/magi-2)；不要把静态图改成视频文件就当作运镜参考。交接时分别标明「商品事实来自哪张图」和「镜头动作来自哪里」，保留原静态图供逐帧复核。
