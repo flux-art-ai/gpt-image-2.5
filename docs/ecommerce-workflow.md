@@ -66,6 +66,8 @@ GPT Image 2.5 适用于另一个明确任务：从已经验收的单张视觉出
 
 如果交付目标是从商品图中提取主体并输出透明 PNG，可使用 Flux Art 的[智能抠图中文工具](https://flux-art.cn/zh/ai-tools/remove-background)或 [Background Remover English workspace](https://flux-art.cn/en/ai-tools/remove-background)。工具页允许描述要保留的主体，并提示细节与构图可能变化；此工具与 GPT Image 2.5 的 Flare / Sunburst 图片生成和编辑入口是不同任务路径。
 
+**多张已验收的 GPT Image 2.5 静态图要提取透明主体时，走独立的批量抠图。** 从[中文工具](https://flux-art.cn/zh/ai-tools/batch-cutout)或 [English tool](https://flux-art.cn/en/ai-tools/batch-cutout)添加图片，保留原导出作为上游对照。若只有一张错抠了配件，按[单独指定与返修](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/batch-product-cutout-subject-selection.md)只处理该张；若上游原图已画错实物，先改原稿，不能用抠图把错误外形当成通过。
+
 将提取结果放到目标页面可能使用的背景色上检查边缘、孔洞、商品轮廓和细小配件，再与原图核对标签、颜色、透明部件及商品结构。未通过时回到原始照片或转人工处理。若要把完整商品置于新场景，改用[一键换背景](https://flux-art.cn/zh/ai-ecommerce/product-background)，不要把抠图任务写成 GPT Image 2.5 参数。
 
 For a transparent product cutout, use Flux Art’s separate [Background Remover workspace](https://flux-art.cn/en/ai-tools/remove-background), not a GPT Image 2.5 setting. The tool page lets you describe the subject to keep and warns that details or composition may change. Review the outline against the source and intended background, then verify product labels, color, accessories and transparent parts. Use [Background Replace](https://flux-art.cn/en/ai-ecommerce/product-background) when the goal is to place the complete product in a new scene.
