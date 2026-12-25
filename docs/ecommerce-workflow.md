@@ -10,6 +10,8 @@ Flux Art 的参考图精细编辑公告介绍了生成前在图片上自由绘�
 
 圈定目标区域后，只提出一个可核对的变化，并列出商品结构、颜色、标签、Logo、包装文字及其他必须保留的内容。结果不仅要看圈内区域，也要检查边缘、接触关系和整张商品图；若标注外发生漂移或商品事实改变，回到原始通过版本，不叠加修补。可复用的操作与提示词见[图片圈选编辑工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/12-fine-edit-annotations.md)。
 
+**已验收的 GPT Image 2.5 输出要单独清除一道具时，重新在导出图上选区。** [智能消除](https://flux-art.cn/zh/ai-tools/object-remover)的智能点选是独立工具，不是 Flare 或 Sunburst 的参数，也不沿用之前画在参考图上的箭头。按[商品边缘误选检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-smart-selection-spill.md)先看导出图是否遮挡真实结构，再决定消除、缩小范围或补拍。
+
 **圈选前先检查预览里的朝向。** 用手机侧拍的商品图时，对照原片确认包装开口和标签朝向，再在 GPT Image 2.5 当前预览上重画箭头或圈选。若更换了方向已校正的参考图，不复用基于旧预览的标注；如果成片才发生镜像，回查商品结构和编辑目标，不拿旋转副本覆盖原始证据。可按[文件方向和预览分流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-reference-orientation.md)确认应先换输入，还是再试一次局部编辑。
 
 ## 先做一张代表商品图
