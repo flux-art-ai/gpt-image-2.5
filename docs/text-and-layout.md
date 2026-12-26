@@ -111,6 +111,10 @@
 | 下载图正确，只有竖版裁掉末字 | 在实际竖版画框内重排标题，或使用页面自己的标题栏。调整后同时预览桌面和手机，不在原图里补写第二个「杯」。 |
 | 字没被裁，页面按钮压住标题 | 在页面预览中暂时隐藏按钮以确认遮挡来源，再调整版块位置或另排文字。不要为移动页面按钮而重新生成商品。 |
 
+### GPT Image 2.5 的方图改横幅，要重新生成标题吗？
+
+如果商品和标题已经通过，只是横幅少了留白，先用已审无字底图做[智能扩图](https://flux-art.cn/zh/ai-tools/outpaint)（[English](https://flux-art.cn/en/ai-tools/outpaint)），检查边缘和商品后，再在排版工具放回原来那条标题。扩图是独立工作台，不是 Flare 或 Sunburst 的新画幅参数。若手里只有带字定稿且不能改字，直接用原图合成横幅，省去重新逐字校对生成标题的风险。具体分流见[方形商品图改横幅](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-banner-outpaint.md)。
+
 ## 发布前的文字检查
 
 1. 对照原始文案逐字读一遍，不只看缩略图。
