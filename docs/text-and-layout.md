@@ -115,6 +115,10 @@
 
 如果商品和标题已经通过，只是横幅少了留白，先用已审无字底图做[智能扩图](https://flux-art.cn/zh/ai-tools/outpaint)（[English](https://flux-art.cn/en/ai-tools/outpaint)），检查边缘和商品后，再在排版工具放回原来那条标题。扩图是独立工作台，不是 Flare 或 Sunburst 的新画幅参数。若手里只有带字定稿且不能改字，直接用原图合成横幅，省去重新逐字校对生成标题的风险。具体分流见[方形商品图改横幅](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-banner-outpaint.md)。
 
+### Logo 字对了，但压纹变成平面印刷怎么办？
+
+先按商品工艺错误处理，不按标题错字处理：把通过的实拍与 GPT Image 2.5 候选对齐，看看压纹是否仍嵌在同一块皮革里，还是被替换成一层填色文字。若改图目标只是标题或背景，保留原片上的商品标记区域；不要用 Flare 或 Sunburst 反复重画它。需要补证时先拍侧光近照，再按[商品压印验收清单](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-embossed-logo.md)检查凹凸和位置。
+
 ## 发布前的文字检查
 
 1. 对照原始文案逐字读一遍，不只看缩略图。
