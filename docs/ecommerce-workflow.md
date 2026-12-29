@@ -116,6 +116,10 @@ For an unwanted person or prop, use the separate [Object Remover tool](https://f
 
 同一个 SKU 的尺寸说明要随交付图保留测量对象、单位与规格来源；切换模型版本或图片比例都不会改变这个数据来源。需要区分内腔和发货外箱时，见[商品尺寸图指南](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-dimension-image.md)。
 
+### GPT Image 2.5 已有整机图，能直接做爆炸图吗？
+
+整机图只证明外观，不能证明内部零件或安装次序。需要用 Flare 或 Sunburst 处理 A+ 的单个零件图时，从同 SKU 的实拍开始，先只改周围背景，核对轮廓、连接面和朝向；用排版工具在通过的图上排入已核实的名称和箭头。没有装配图或拆分照片时，保留外观图或改做可核验的配件清单，不从生成结果反推部件。[A+ 商品爆炸图的素材分流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/a-plus-product-exploded-view.md)
+
 ## 从代表图交接到可追踪批次
 
 代表图通过后，不要只把一张“看起来正确”的图片发给下一环节。为每个输出保存完整 SKU、图片用途、GPT Image 2.5 版本、递增修订号与验收状态，例如 `box-green-large-hero-sunburst-v03-approved.webp`。
