@@ -51,6 +51,10 @@ GPT Image 2.5 适合对已通过主体做有界编辑，但“服装上身、只
 
 深底候选新增一条横向高光时，不要立刻圈选抹掉：先以原片的瓶肩和标签为固定参照，看液体边界是否移动。比较 Flare 和 Sunburst 时，两张候选都用同一张直立、同机位的实拍做基线。若只有反光改变而实物仍清楚，无需返修液面；不能分辨时先补拍。[液面与反光的对照检查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-fill-level.md)
 
+### 怎样只改包外背景，不重画内袋？
+
+在 GPT Image 2.5 试做之前，用同款开口实拍确认拉链与包口边缘，再用近照定位内袋；把可编辑区域写成「包外桌面」，避免笼统要求「让照片更明亮」。如果同一张图里深色内衬和背景连成一片，可先用原片裁切或手工排版；把内袋抹亮并不能证明那里有隔层。比较 Flare 和 Sunburst 时固定同一开口原片和修改边界，逐项核对内袋位置、数量和开口方向。[包包内衬与内袋验收](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-bag-lining.md)
+
 ## 场景二：只改一种材质
 
 概念设计可以尝试材质变化；真实在售商品图必须以实际材质为准，不把概念效果当作商品实拍。
